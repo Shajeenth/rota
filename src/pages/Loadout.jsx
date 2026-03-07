@@ -43,7 +43,7 @@ function Loadout() {
           document.getElementById('vehicleID').value,
           document.getElementById('period').value
       ]
-      if (!Number.isFinite(+customer[3])){
+      if (!Number.isFinite(+customer[-1])){
         alert("Period must be a number"); //Checks if the period is a number
       }
       else{
