@@ -19,7 +19,7 @@ function Hero() {
                 className="hero bg-base-200 min-h-screen"
                 style={{
                     backgroundImage:
-                    "url(./src/pages/components/assets/bgtire.png)" 
+                    "url(./public/bgtire.png)" 
                 }} /* Uses a background image for the hero */
             >
                 <div className="hero-content flex-col lg:flex-row-reverse">
